@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "visualclient",
+  "version": "${version}",
+  "name": "Visual Client",
+  "description": "Client-side visual utilities.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.visualclient.VisualClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}
